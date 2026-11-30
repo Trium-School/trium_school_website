@@ -2,14 +2,14 @@
   "hero": {
     "eyebrow": "Our differentiators",
     "title": "What makes Trium different",
-    "subtitle": "A progressive CBSE school where academic excellence, real-world learning, and the whole child grow together."
+    "subtitle": "The Trium School is a holistic, CBSE-aligned school in Makhmalabad, Nashik, where academic learning, experiential education and personal development come together to prepare children for life."
   },
   "differentiators": [
     {
       "id": "academic-excellence",
       "title": "Academic Excellence And Beyond – Mind, Body and Soul",
       "body": [
-        "The Trium School is a progressive CBSE school aligned with the NEP where students learn by doing, going beyond just textbooks and tests. Students at Trium strive towards academic excellence, not just for exams but for excelling in real life. Through lab work, field trips and projects, every lesson is brought to life.",
+        "At The Trium School, holistic education in Makhmalabad goes beyond textbooks and examinations. Our approach brings together academic learning, physical wellbeing, creativity and character development. Through practical activities, projects and meaningful experiences, students develop the knowledge and confidence to apply what they learn in everyday life.",
         "Sports and Extracurriculars are thoughtfully designed and integrated into everyday life at school to ensure all-rounded development for every child."
       ],
       "highlights": ["CBSE curriculum", "Deep Learning"]
@@ -18,7 +18,7 @@
       "id": "world-class-teachers",
       "title": "World class teachers",
       "body": [
-        "Trium recruits the best teachers – period! We understand that the most important relation in a school is between the student and the teacher and we ensure that our teachers are the most qualified and well trained in the business. They undergo continuous professional development and given the best of the resources to ensure best in-class output."
+        "Our educators play an important role in every child's learning journey. Through thoughtful teaching, individual guidance and continuous professional development, they create an encouraging environment where students can ask questions, explore ideas and develop their abilities with confidence."
       ],
       "highlights": ["Best teachers", "Top class training"]
     },
@@ -26,7 +26,7 @@
       "id": "trium-orator",
       "title": "Trium Orator",
       "body": [
-        "The Trium Orator is a specially developed program run by experts to ensure every Trium student develops into a confident speaker. Through multiple curated opportunities and ever expanding stage, Trium students become confident and vocal."
+        "Trium Orator is our signature communication programme, designed to develop confident speakers and thoughtful communicators. Through debates, storytelling, presentations and other speaking opportunities, students strengthen their expression, critical thinking and ability to communicate ideas with clarity."
       ],
       "highlights": ["Led by expert practitioners", "Confidence development"]
     },
@@ -34,7 +34,7 @@
       "id": "trium-innovator",
       "title": "Trium Innovator",
       "body": [
-        "The Trium Innovator is a design program aligned with best tech Universities of the India to give our students a strong grounding in the STEM (Science-Technology-Engineering-Maths) disciplines with the added edge of AI. It is designed to give the students edge in today’s AI world and help them be free and innovative thinkers who shape the world around them."
+        "Trium Innovator is our STEM and entrepreneurship programme, encouraging students to explore technology, design thinking and creative problem-solving. Through robotics, coding and practical projects, students learn to turn ideas into solutions and develop skills for an increasingly technology-driven world."
       ],
       "highlights": ["AI and technology forward", "Innovation excellence"]
     },
@@ -42,7 +42,7 @@
       "id": "real-world-education",
       "title": "Trium “Real-World Education” model",
       "body": [
-        "At Trium school, every student spends 5 days a month working on a real-life project aligned to their course-work learning to put their academic education to use. These are led by dedicated project-leads and are sometimes helped by external mentors."
+        "Our Real-World Education Model connects classroom learning with practical challenges. Through projects linked to their coursework, students explore real-life problems, apply their knowledge and develop collaboration, critical thinking and practical skills."
       ],
       "highlights": ["“Real-world” education projects", "Mentoring by experts"]
     }
@@ -52,7 +52,7 @@
       "id": "early-years",
       "eyebrow": "Early Years · Grades Pre-Nursery to KG2",
       "title": "The Early Years",
-      "intro": "Play-based learning that sparks curiosity, builds language, and lays the foundation for a lifelong love of discovery.",
+      "intro": "Our Early Years programme nurtures foundational skills through play, exploration, creativity and everyday learning experiences.",
       "subjects": [
         ["Literacy", "Storytelling, phonics, rhymes, and language-rich play that build confident early communicators."],
         ["Numeracy", "Hands-on mathematical exploration through sorting, counting, patterns, and everyday problem-solving."],
@@ -66,7 +66,7 @@
       "id": "primary-years",
       "eyebrow": "Primary Years · Grades 1–5(CBSE)",
       "title": "The Primary Years",
-      "intro": "A holistic, inquiry-driven programme that weaves together academics, wellbeing, the arts and physical education — helping every child grow into a confident, caring learner.",
+      "intro": "Our primary programme combines academic foundations with holistic education, inquiry and experiential learning. Students develop knowledge, creativity, wellbeing and practical skills through connected classroom experiences.",
       "subjects": [
         ["Language", "Building oral, written, and reading skills as the foundation for every subject. Based on NEP, we will be having English, Hindi Marathi. In addition, a foreign language club will be giving children exposure to a foreign language as well."],
         ["Mathematics", "Numerical fluency through geometry, measurement, and confident mental arithmetic."],
@@ -80,7 +80,7 @@
       "id": "middle-years",
       "eyebrow": "Middle Years · Grades 6–10(CBSE)",
       "title": "The Middle Years",
-      "intro": "A rigorous, balanced curriculum that connects disciplines and sparks bold thinking — building the skills, resilience, and self-awareness students carry into senior school.",
+      "intro": "Our Middle Years programme combines academics, critical thinking and practical learning, building independence, creativity and resilience for future success.",
       "subjects": [
         ["Language & Literature", "Reading, writing, and critical thinking through diverse texts and discussion."],
         ["Mathematics", "Logical reasoning and problem-solving through applied learning."],
@@ -129,7 +129,7 @@
   },
   "cta": {
     "heading": "See what makes Trium different",
-    "body": "Discover a school where learning is designed for life.",
+    "body": "Discover holistic education at The Trium School, Makhmalabad, Nashik, where learning develops knowledge, confidence, creativity and practical skills.",
     "button": "Explore admissions"
   }
 }

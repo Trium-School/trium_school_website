@@ -53,48 +53,91 @@ export default function CareersPage() {
     message: "",
   });
 
-  // const jsonLd = {
-  //   "@context": "https://schema.org",
-  //   "@type": "WebPage",
-  //   "@id": `${site}/careers#webpage`,
-  //   name: "Careers — The Trium School",
-  //   url: `${site}/careers`,
-  //   isPartOf: { "@id": `${site}/#website` },
-  //   about: { "@id": `${site}/#organization` },
-  //   mainEntity: {
-  //     "@type": "ItemList",
-  //     name: "Open Positions at The Trium School",
-  //     itemListElement: careers.openings.positions.map((pos, i) => ({
-  //       "@type": "ListItem",
-  //       position: i + 1,
-  //       item: {
-  //         "@type": "JobPosting",
-  //         title: pos.title,
-  //         description: pos.description,
-  //         employmentType: "FULL_TIME",
-  //         hiringOrganization: {
-  //           "@type": "EducationalOrganization",
-  //           name: "The Trium School",
-  //           sameAs: site,
-  //         },
-  //         jobLocation: {
-  //           "@type": "Place",
-  //           address: {
-  //             "@type": "PostalAddress",
-  //             addressLocality: "Nashik",
-  //             addressRegion: "Maharashtra",
-  //             addressCountry: "IN",
-  //           },
-  //         },
-  //         datePosted: "2026-09-01",
-  //       },
-  //     })),
-  //   },
-  // };
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://triumschool.in/careers#webpage",
+        url: "https://triumschool.in/careers",
+        name: "Careers at The Trium School, Nashik | Join Our Team",
+        description:
+          "Explore teaching and administrative jobs at The Trium School, Nashik. Join our collaborative team and help shape young minds through progressive education.",
+        inLanguage: "en-IN",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/careers#openings",
+        },
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://triumschool.in/careers#openings",
+        name: "Current Career Opportunities at The Trium School",
+        description:
+          "Current full-time administrative and education openings listed by The Trium School for the 2026–27 academic year.",
+        itemListOrder: "https://schema.org/ItemListUnordered",
+        numberOfItems: 5,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            item: {
+              "@type": "Thing",
+              name: "Sales and Marketing Manager",
+              description: "Full-time administrative position.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            item: {
+              "@type": "Thing",
+              name: "Admission Counsellor",
+              description: "Full-time administrative position.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            item: {
+              "@type": "Thing",
+              name: "Early Years Educator (Pre-K & Kindergarten)",
+              description: "Full-time Early Years position.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 4,
+            item: {
+              "@type": "Thing",
+              name: "Business Development Executive",
+              description: "Full-time administrative position.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 5,
+            item: {
+              "@type": "Thing",
+              name: "Administrative Coordinator",
+              description: "Full-time administrative position.",
+            },
+          },
+        ],
+      },
+    ],
+  };
 
   const handleChange = (
     e: React.ChangeEvent<
-      HTMLInputElement | globalThis.HTMLTextAreaElement | globalThis.HTMLSelectElement
+      | HTMLInputElement
+      | globalThis.HTMLTextAreaElement
+      | globalThis.HTMLSelectElement
     >,
   ) => {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -132,44 +175,54 @@ export default function CareersPage() {
   return (
     <>
       <Helmet>
-        <title>Careers — The Trium School | Join Our Team in Nashik</title>
+        <title>Careers at The Trium School, Nashik | Join Our Team</title>
         <meta
           name="description"
-          content="Explore teaching and staff opportunities at The Trium School, Nashik. Join a passionate team dedicated to transformative K–12 education."
+          content="Explore teaching and administrative jobs at The Trium School, Nashik. Join our collaborative team and help shape young minds through progressive education."
         />
         <link rel="canonical" href="https://triumschool.in/careers" />
+
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_IN" />
         <meta property="og:site_name" content="The Trium School" />
         <meta property="og:url" content="https://triumschool.in/careers" />
         <meta
           property="og:title"
-          content="Careers at The Trium School | Join Our Team"
+          content="Careers at The Trium School, Nashik | Join Our Team"
         />
         <meta
           property="og:description"
-          content="Build a meaningful career at The Trium School. Explore teaching and administrative opportunities and help shape young minds through progressive education."
+          content="Explore teaching and administrative jobs at The Trium School, Nashik. Join our collaborative team and help shape young minds through progressive education."
         />
         <meta
           property="og:image"
-          content="https://triumschool.in/airo-assets/images/layouts/header/the-trium-school"
+          content="https://triumschool.in/media/Collegial%20Conversation%20in%20a%20Modern%20School%20Corridor.png"
         />
-        <meta property="og:image:alt" content="The Trium School logo" />
+        <meta
+          property="og:image:alt"
+          content="Trium School educators collaborating in a modern school corridor"
+        />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Careers at The Trium School | Join Our Team"
+          content="Careers at The Trium School, Nashik | Join Our Team"
         />
         <meta
           name="twitter:description"
-          content="Build a meaningful career at The Trium School. Explore teaching and administrative opportunities and help shape young minds through progressive education."
+          content="Explore teaching and administrative jobs at The Trium School, Nashik. Join our collaborative team and help shape young minds through progressive education."
         />
         <meta
           name="twitter:image"
-          content="https://triumschool.in/airo-assets/images/layouts/header/the-trium-school"
+          content="https://triumschool.in/media/Collegial%20Conversation%20in%20a%20Modern%20School%20Corridor.png"
         />
-        <meta name="twitter:image:alt" content="The Trium School logo" />
+        <meta
+          name="twitter:image:alt"
+          content="Trium School educators collaborating in a modern school corridor"
+        />
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
 
       <main>

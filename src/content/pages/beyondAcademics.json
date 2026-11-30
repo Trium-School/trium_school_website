@@ -2,7 +2,7 @@
   "hero": {
     "eyebrow": "Beyond Academics",
     "title": "Experiences that shape the whole child",
-    "subtitle": "At Trium, students learn through making, performing, creating, and moving — building the confidence and character to thrive beyond the classroom."
+    "subtitle": "At The Trium School in Makhmalabad, Nashik, students explore sports, arts and technology, building confidence, creativity and life skills beyond the classroom."
   },
   "experiences": [
     {
@@ -11,7 +11,7 @@
       "title": "Trium Innovators - Coding, Robotics & AI",
       "image": "media/Collaborative Robotics Lab Workshop.png",
       "color": "#4285f4",
-      "intro": "A hands-on tech track where students design programmes, build robots, and explore how artificial intelligence actually works.",
+      "intro": "Students explore coding, robotics and artificial intelligence through hands-on activities that encourage experimentation, logical thinking and problem-solving. They learn to create, test and improve ideas while developing technical skills and collaboration.",
       "description": "Through experimentation, debugging, and iteration, they move from curious users of technology to confident creators of it.",
       "skills": ["Coding", "Robotics", "AI & Machine Learning", "Computational Thinking", "Problem Solving", "Collaboration"]
     },
@@ -21,7 +21,7 @@
       "title": "Arts- Music and Dance",
       "image": "media/Creative Arts Rehearsal at Trium School.png",
       "color": "#f9a500",
-      "intro": "At Trium, music, dance and arts sit on the timetable every week — not as an extra, but as a subject every student rehearses, performs, and creates in.",
+      "intro": "Music and dance give students opportunities to express themselves, perform and create. Through regular practice, they develop rhythm, discipline, teamwork and confidence while making the arts an important part of school life.",
       "description": "Through composition, choreography, and performance, children build discipline and expression that carry into everything else they do.",
       "skills": ["Rhythm", "Expression", "Discipline", "Teamwork", "Memory", "Confidence"]
     },
@@ -31,7 +31,7 @@
       "title": "Visual Arts",
       "image": "/media/Trium kids.png",
       "color": "#f04424",
-      "intro": "Visual arts sit alongside maths and language on the Trium timetable — a scheduled, assessed subject where children paint, sculpt, and design every week.",
+      "intro": "Through drawing, painting, sculpture and craft, students develop creativity, observation and self-expression. These activities encourage them to explore ideas, experiment with different techniques and communicate visually.",
       "description": "Through drawing, colour, and craft, students learn to observe closely, take creative risks, and communicate ideas words alone can't carry.",
       "skills": ["Observation", "Creativity", "Composition", "Craftsmanship", "Risk-Taking", "Self-Expression"]
     },
@@ -41,14 +41,14 @@
       "title": "Sports",
       "image": "/media/Sports.png",
       "color": "#4285f4",
-      "intro": "Physical education at Trium runs daily, not weekly — sport is treated as essential to how children learn to lead, compete, and recover, not a break from the classroom.",
+      "intro": "Regular physical education and sports activities help students develop fitness, teamwork, resilience and leadership. Through games and team sports, they learn fair play, coordination and the value of consistent effort.",
       "description": "Through games, fitness, and team sport, students build resilience, fair play, and the habit of pushing themselves further.",
       "skills": ["Teamwork", "Resilience", "Fair Play", "Coordination", "Leadership", "Endurance"]
     }
   ],
   "realWorldEducation": {
     "heading": "The TRIUM “Real World Education” model",
-    "description": "The TRIUM “Real World Education” focuses on utilization of the theoretical learning into practical application. Students will spend 5 days a month as “Bagless days” where they will work on special projects designed to take their learning into the real-world. In this, they will be guided by special mentors and teachers.",
+    "description": "The TRIUM Real World Education model connects classroom learning with practical application. Through monthly Bagless Days and guided projects, students explore real-world challenges, work with mentors and apply their knowledge beyond the classroom.",
     "projects": [
       {
         "id": "kitchen-garden",
@@ -122,7 +122,7 @@
   },
   "cta": {
     "heading": "A fuller journey for every learner",
-    "body": "Give your child space to discover what they can do, make, perform, and become.",
+    "body": "Discover how sports, arts, technology and experiential learning at The Trium School in Makhmalabad, Nashik, support your child's growth beyond academics.",
     "button": "Explore admissions"
   }
 }

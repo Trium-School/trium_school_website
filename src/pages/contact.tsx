@@ -1,19 +1,27 @@
-import React, { useState } from 'react';
-import { Helmet } from '@dr.pogodin/react-helmet';
-import { motion } from 'motion/react';
-import { MapPin, Phone, Mail, Clock, CheckCircle2, Send } from 'lucide-react';
-import { contact } from 'virtual:content';
+import React, { useState } from "react";
+import { Helmet } from "@dr.pogodin/react-helmet";
+import { motion } from "motion/react";
+import { MapPin, Phone, Mail, Clock, CheckCircle2, Send } from "lucide-react";
+import { contact } from "virtual:content";
 
 // const site = 'https://triumschool.in';
 // const url = `${site}/contact`;
 
-function FadeUp({ children, delay = 0, className = '' }: { children: React.ReactNode; delay?: number; className?: string }) {
+function FadeUp({
+  children,
+  delay = 0,
+  className = "",
+}: {
+  children: React.ReactNode;
+  delay?: number;
+  className?: string;
+}) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.6, delay, ease: 'easeOut' as const }}
+      viewport={{ once: true, margin: "-60px" }}
+      transition={{ duration: 0.6, delay, ease: "easeOut" as const }}
       className={className}
     >
       {children}
@@ -30,77 +38,153 @@ type FormState = {
 };
 
 export default function ContactPage() {
-  const [form, setForm] = useState<FormState>({ name: '', email: '', phone: '', subject: '', message: '' });
+  const [form, setForm] = useState<FormState>({
+    name: "",
+    email: "",
+    phone: "",
+    subject: "",
+    message: "",
+  });
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
-  const [error, setError] = useState('');
+  const [error, setError] = useState("");
 
-  function handleChange(e: React.ChangeEvent<HTMLInputElement | globalThis.HTMLTextAreaElement>) {
+  function handleChange(
+    e: React.ChangeEvent<HTMLInputElement | globalThis.HTMLTextAreaElement>,
+  ) {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   }
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    setError('');
+    setError("");
     setSubmitting(true);
     try {
-      const res = await globalThis.fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+      const res = await globalThis.fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),
       });
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
-        throw new Error(data.error || 'Failed to send your message.');
+        throw new Error(data.error || "Failed to send your message.");
       }
       setSubmitted(true);
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Something went wrong. Please try again or email us directly.');
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Something went wrong. Please try again or email us directly.",
+      );
     } finally {
       setSubmitting(false);
     }
   }
 
-  // const jsonLd = {
-  //   '@context': 'https://schema.org',
-  //   '@type': 'ContactPage',
-  //   '@id': `${url}#webpage`,
-  //   name: 'Contact — The Trium School',
-  //   url,
-  //   isPartOf: { '@id': `${site}/#website` },
-  //   about: { '@id': `${site}/#organization` },
-  // };
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": "https://triumschool.in/contact#webpage",
+        url: "https://triumschool.in/contact",
+        name: "Contact The Trium School, Makhmalabad Nashik",
+        description:
+          "Contact The Trium School in Makhmalabad, Nashik for admission enquiries, campus visits and school information.",
+        inLanguage: "en-IN",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/#school",
+        },
+      },
+      {
+        "@type": "ContactPoint",
+        "@id": "https://triumschool.in/contact#contactpoint",
+        telephone: "+91-1800-889-8407",
+        email: "admissions@triumschool.in",
+        contactType: "admissions and general enquiries",
+        availableLanguage: ["English", "Hindi", "Marathi"],
+        url: "https://triumschool.in/contact",
+      },
+    ],
+  };
+
 
   const detailItems = [
-    { icon: MapPin, label: contact.details.address_label, value: contact.details.address },
-    { icon: Phone, label: contact.details.phone_label, value: contact.details.phone },
-    { icon: Mail, label: contact.details.email_label, value: contact.details.email },
-    { icon: Clock, label: contact.details.hours_label, value: contact.details.hours },
+    {
+      icon: MapPin,
+      label: contact.details.address_label,
+      value: contact.details.address,
+    },
+    {
+      icon: Phone,
+      label: contact.details.phone_label,
+      value: contact.details.phone,
+    },
+    {
+      icon: Mail,
+      label: contact.details.email_label,
+      value: contact.details.email,
+    },
+    {
+      icon: Clock,
+      label: contact.details.hours_label,
+      value: contact.details.hours,
+    },
   ];
 
   return (
     <>
       <Helmet>
-        <title>Contact Us — The Trium School, Nashik</title>
+        <title>
+          Contact The Trium School, Makhmalabad Nashik | Get in Touch
+        </title>
         <meta
           name="description"
-          content="Get in touch with The Trium School in Makhmalabad, Nashik. Call, email, or send us a message about admissions, campus visits, or any enquiry."
+          content="Contact The Trium School in Makhmalabad, Nashik for admission enquiries, campus visits and school information. Call, email or send us a message."
         />
         <link rel="canonical" href="https://triumschool.in/contact" />
-        <meta property="og:type" content="website"/>
-        <meta property="og:locale" content="en_IN"/>
-        <meta property="og:site_name" content="The Trium School"/>
-        <meta property="og:url" content="https://triumschool.in/contact"/>
-        <meta property="og:title" content="Contact The Trium School | Get in Touch"/>
-        <meta property="og:description" content="Get in touch with The Trium School in Makhmalabad, Nashik. Contact our team for admissions enquiries, campus visits and information about our school."/>
-        <meta property="og:image" content="https://triumschool.in/airo-assets/images/layouts/header/the-trium-school"/>
-        <meta property="og:image:alt" content="The Trium School logo"/>
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="en_IN" />
+        <meta property="og:site_name" content="The Trium School" />
+        <meta property="og:url" content="https://triumschool.in/contact" />
+        <meta
+          property="og:title"
+          content="Contact The Trium School, Nashik | Get in Touch"
+        />
+        <meta
+          property="og:description"
+          content="Contact The Trium School in Makhmalabad, Nashik for admission enquiries, campus visits and school information. Call, email or send us a message."
+        />
+        <meta
+          property="og:image"
+          content="https://triumschool.in/media/Trium%20Contact%20Us.png"
+        />
+        <meta property="og:image:alt" content="The Trium School entrance" />
 
-        <meta name="twitter:card" content="summary_large_image"/>
-        <meta name="twitter:title" content="Contact The Trium School | Get in Touch"/>
-        <meta name="twitter:description" content="Get in touch with The Trium School in Makhmalabad, Nashik. Contact our team for admissions enquiries, campus visits and information about our school."/>
-        <meta name="twitter:image" content="https://triumschool.in/airo-assets/images/layouts/header/the-trium-school"/>
-        <meta name="twitter:image:alt" content="The Trium School logo"/>
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+          name="twitter:title"
+          content="Contact The Trium School, Nashik | Get in Touch"
+        />
+        <meta
+          name="twitter:description"
+          content="Contact The Trium School in Makhmalabad, Nashik for admission enquiries, campus visits and school information. Call, email or send us a message."
+        />
+        <meta
+          name="twitter:image"
+          content="https://triumschool.in/media/Trium%20Contact%20Us.png"
+        />
+        <meta name="twitter:image:alt" content="The Trium School entrance" />
+
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
 
       <main>

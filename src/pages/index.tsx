@@ -253,50 +253,70 @@ function BrushUnderline({ color }: { color: string }) {
 
 export default function HomePage() {
   const navigate = useNavigate();
-  const site = "https://triumschool.in";
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebSite",
-        "@id": `${site}/#website`,
+        "@type": "School",
+        "@id": "https://triumschool.in/#school",
         name: "The Trium School",
-        url: `${site}/`,
-      },
-      {
-        "@type": ["EducationalOrganization", "School"],
-        "@id": `${site}/#organization`,
-        name: "The Trium School",
-        url: `${site}/`,
-        logo: `${site}/airo-assets/images/logo/horizontal`,
+        url: "https://triumschool.in/",
         description:
-          "A K–12 school in Makhmalabad, Nashik offering inquiry-based education from Early Years through Grade 12.",
+          "The Trium School in Makhmalabad, Nashik, provides holistic, CBSE-aligned and experiential education focused on developing every child's Mind, Body and Soul.",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://triumschool.in/assets/The-Trium-School-Final-Logo-01.png",
+        },
+        image: "https://triumschool.in/media/Banner.png",
+        telephone: "+91-1800-889-8407",
+        email: "admissions@triumschool.in",
         address: {
           "@type": "PostalAddress",
+          streetAddress: "Sulewadi Road, Makhmalabad",
           addressLocality: "Nashik",
           addressRegion: "Maharashtra",
           addressCountry: "IN",
         },
-        areaServed: "Nashik",
-        keywords:
-          "K-12 school Nashik, best school Nashik, admissions Nashik, CBSE school Nashik, Trium School",
+        areaServed: {
+          "@type": "City",
+          name: "Nashik",
+        },
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://triumschool.in/#website",
+        url: "https://triumschool.in/",
+        name: "The Trium School",
+        publisher: {
+          "@id": "https://triumschool.in/#school",
+        },
+        inLanguage: "en-IN",
       },
       {
         "@type": "WebPage",
-        "@id": `${site}/#webpage`,
-        url: `${site}/`,
-        name: "The Trium School — Where Every Child Triumphs",
+        "@id": "https://triumschool.in/#webpage",
+        url: "https://triumschool.in/",
+        name: "School in Makhmalabad Nashik | The Trium School, Nashik",
+        description:
+          "Looking for a school in Makhmalabad, Nashik? Discover The Trium School's holistic, CBSE-aligned learning and experiential education for children from Nursery to Grade 10.",
         isPartOf: {
-          "@id": `${site}/#website`,
+          "@id": "https://triumschool.in/#website",
         },
         about: {
-          "@id": `${site}/#organization`,
+          "@id": "https://triumschool.in/#school",
         },
-        datePublished: "2025-01-01",
-        dateModified: "2026-09-29",
+        mainEntity: {
+          "@id": "https://triumschool.in/#school",
+        },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: "https://triumschool.in/media/Banner.png",
+        },
+        inLanguage: "en-IN",
       },
     ],
   };
+
 
   const heroImages = [
     {
@@ -369,44 +389,49 @@ export default function HomePage() {
   return (
     <>
       <Helmet>
-        <title>
-          The Trium School — Where Every Child Triumphs | K–12 School
-        </title>
+        <title>School in Makhmalabad Nashik | The Trium School, Nashik</title>
+        <meta
+          name="description"
+          content="Looking for a school in Makhmalabad, Nashik? Discover The Trium School's holistic, CBSE-aligned learning and experiential education for children from Nursery to Grade 10."
+        />
+        <link rel="canonical" href="https://triumschool.in/" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://triumschool.in/" />
         <meta
           property="og:title"
-          content="The Trium School | Where Every Child Triumphs"
+          content="School in Makhmalabad Nashik | The Trium School"
         />
         <meta
           property="og:description"
-          content="Discover The Trium School in Makhmalabad, Nashik, where children grow through academics, creativity, innovation and holistic learning."
+          content="Discover The Trium School in Makhmalabad, Nashik, offering holistic, CBSE-aligned and experiential learning that nurtures every child's Mind, Body and Soul."
         />
         <meta
           property="og:image"
-          content="https://triumschool.in/media/worldclass_teachers.png"
+          content="https://triumschool.in/media/Banner.png"
         />
         <meta
           property="og:image:alt"
-          content="World-class teachers at The Trium School"
+          content="Students learning and collaborating at The Trium School, Nashik"
         />
-        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="The Trium School | Where Every Child Triumphs"
+          content="School in Makhmalabad Nashik | The Trium School"
         />
         <meta
           name="twitter:description"
-          content="Discover The Trium School in Makhmalabad, Nashik, where children grow through academics, creativity, innovation and holistic learning."
+          content="Discover holistic, CBSE-aligned and experiential learning at The Trium School, Makhmalabad, Nashik."
         />
         <meta
           name="twitter:image"
-          content="https://triumschool.in/media/worldclass_teachers.png"
+          content="https://triumschool.in/media/Banner.png"
         />
         <script type="application/ld+json">
           {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
         </script>
+
       </Helmet>
 
       <main>
@@ -1059,6 +1084,13 @@ export default function HomePage() {
               >
                 {home.programs.subheading}
               </h2>
+              <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+                At The Trium School, every stage of learning is designed to
+                support a child's academic, personal and social development.
+                From the early years through the senior grades, our approach
+                encourages curiosity, confidence, independent thinking and
+                holistic growth.
+              </p>
             </FadeUp>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mx-auto">
@@ -1133,11 +1165,17 @@ export default function HomePage() {
           <div className="container mx-auto px-6">
             <FadeUp className="text-center mb-16">
               <h2
-                className="text-4xl md:text-5xl font-bold text-primary leading-tight"
+                className="text-4xl md:text-5xl font-bold text-primary leading-tight mb-4"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
                 {home.admissions_process.heading}
               </h2>
+              <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+                Admissions are open for the 2027–28 academic session at The
+                Trium School, Makhmalabad, Nashik, for students from Nursery to
+                Grade 12. Parents can connect with our admissions team to
+                understand the application process and arrange a campus visit.
+              </p>
             </FadeUp>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -1347,7 +1385,9 @@ export default function HomePage() {
                 </h2>
 
                 <p className="text-muted-foreground text-base md:text-lg max-w-2xl mx-auto">
-                  Take a closer look at the spaces that inspire learning.
+                  Looking for schools near Makhmalabad or a school near Gangapur
+                  Road, Nashik? Discover holistic learning at The Trium School,
+                  Makhmalabad.
                 </p>
               </div>
             </FadeUp>
@@ -1624,7 +1664,7 @@ export default function HomePage() {
 
                   <ol className="relative ml-2 sm:ml-3">
                     {activeProject.phases.map(
-                      ([week, phase]: [string, string], index: number) => {
+                      ([week, phase], index: number) => {
                         const isLast =
                           index === activeProject.phases.length - 1;
                         return (

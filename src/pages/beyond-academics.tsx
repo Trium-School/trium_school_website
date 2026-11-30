@@ -177,15 +177,78 @@ export default function BeyondAcademicsPage() {
 
   //   return () => cancelAnimationFrame(frame);
   // }, [location.pathname, location.hash]);
-  // const jsonLd = {
-  //   "@context": "https://schema.org",
-  //   "@type": "WebPage",
-  //   "@id": `${url}#webpage`,
-  //   name: "Beyond Academics — The Trium School",
-  //   url,
-  //   isPartOf: { "@id": `${site}/#website` },
-  //   about: { "@id": `${site}/#organization` },
-  // };
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://triumschool.in/beyond-academics#webpage",
+        url: "https://triumschool.in/beyond-academics",
+        name: "Extracurricular Activities School Nashik | Trium School",
+        description:
+          "The Trium School in Nashik offers cricket, football, yoga, music, dance, drama, arts and robotics to support confidence, teamwork and creativity.",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/beyond-academics#activities",
+        },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: "https://triumschool.in/media/Collaborative%20Robotics%20Lab%20Workshop.png",
+        },
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://triumschool.in/beyond-academics#activities",
+        name: "Beyond Academics Activities at The Trium School",
+        description:
+          "Learning experiences that help students develop creativity, confidence, teamwork and practical skills.",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Coding, Robotics and AI",
+            description:
+              "Hands-on technology learning through coding, robotics, artificial intelligence, computational thinking and problem-solving.",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Music and Dance",
+            description:
+              "Music, dance, composition and performance activities that develop rhythm, expression, discipline, teamwork and confidence.",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Visual Arts",
+            description:
+              "Drawing, painting, sculpting and creative activities that encourage observation, creativity and self-expression.",
+          },
+          {
+            "@type": "ListItem",
+            position: 4,
+            name: "Sports",
+            description:
+              "Physical education, games and team sports that develop resilience, fair play, coordination, leadership and endurance.",
+          },
+          {
+            "@type": "ListItem",
+            position: 5,
+            name: "Real-World Projects",
+            description:
+              "Practical projects and bagless learning days that connect classroom learning with real-world applications.",
+          },
+        ],
+      },
+    ],
+  };
 
   const { hero, experiences, realWorldEducation, cta } = beyondAcademics;
   const experienceColors = experiences.map((experience) => experience.color);
@@ -195,9 +258,13 @@ export default function BeyondAcademicsPage() {
   return (
     <>
       <Helmet>
-        <title>Beyond Academics — The Trium School, Nashik</title>
+        <title>Extracurricular Activities School Nashik | Trium School</title>
+        <meta
+          name="description"
+          content="The Trium School in Nashik offers cricket, football, yoga, music, dance, drama, arts and robotics to support confidence, teamwork and creativity."
+        />
         <link rel="canonical" href="https://triumschool.in/beyond-academics" />
-        <meta name="description" content="Discover learning beyond the classroom at The Trium School through coding, robotics, AI, sports, music, dance, visual arts and real-world projects." />
+
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_IN" />
         <meta property="og:site_name" content="The Trium School" />
@@ -207,11 +274,11 @@ export default function BeyondAcademicsPage() {
         />
         <meta
           property="og:title"
-          content="Beyond Academics | Experiences at The Trium School"
+          content="Extracurricular Activities School Nashik | Trium School"
         />
         <meta
           property="og:description"
-          content="Discover learning beyond the classroom at The Trium School through coding, robotics, AI, sports, music, dance, visual arts and real-world projects."
+          content="The Trium School in Nashik offers cricket, football, yoga, music, dance, drama, arts and robotics to support confidence, teamwork and creativity."
         />
         <meta
           property="og:image"
@@ -225,11 +292,11 @@ export default function BeyondAcademicsPage() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Beyond Academics | Experiences at The Trium School"
+          content="Extracurricular Activities School Nashik | Trium School"
         />
         <meta
           name="twitter:description"
-          content="Discover learning beyond the classroom at The Trium School through coding, robotics, AI, sports, music, dance, visual arts and real-world projects."
+          content="The Trium School in Nashik offers cricket, football, yoga, music, dance, drama, arts and robotics to support confidence, teamwork and creativity."
         />
         <meta
           name="twitter:image"
@@ -239,6 +306,9 @@ export default function BeyondAcademicsPage() {
           name="twitter:image:alt"
           content="Students participating in a collaborative robotics lab workshop at The Trium School"
         />
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
 
       <style>{`

@@ -6,48 +6,48 @@
   },
   "intro": {
     "heading": "Where learning comes alive",
-    "body": "Nestled in the serene surroundings of Makhmalabad, Nashik, our campus blends thoughtful architecture with nature to create an environment where children thrive. From state-of-the-art labs to open green spaces, every facility is purpose-built for holistic development."
+    "body": "Located in Makhmalabad, Nashik, The Trium School campus brings together thoughtfully designed learning spaces, science laboratories, a STEM and robotics studio, sports grounds and creative spaces to support students' academic, physical and creative development. Our campus blends thoughtful architecture with nature to create learning spaces purpose-built for holistic development."
   },
   "facilities": [
     {
       "id": "fac-1",
-      "name": "Smart Classrooms",
-      "description": "Bright, airy classrooms equipped with interactive smart boards and flexible seating that adapts to collaborative and individual learning.",
+      "name": "Learning spaces",
+      "description": "Bright, airy classrooms with interactive smart boards and flexible seating create an engaging environment for collaborative and individual learning.",
       "image_slot": "media/Seamless Modern Classroom Lesson.png",
       "tag": "Learning spaces"
     },
     {
       "id": "fac-2",
-      "name": "Science Laboratories",
-      "description": "Fully equipped science labs where students conduct hands-on experiments from primary school onwards, building scientific curiosity early.",
+      "name": "STEM",
+      "description": "Our science laboratories in Nashik give students opportunities to conduct hands-on experiments, explore scientific concepts and develop curiosity through practical learning.",
       "image_slot": "media/Young Scientists Exploring a Colourful Lab.png",
       "tag": "STEM"
     },
     {
       "id": "fac-3",
-      "name": "STEM & Robotics Studio",
-      "description": "A dedicated maker space with robotics kits, coding stations, and 3D printing tools — where ideas become prototypes.",
+      "name": "Innovation",
+      "description": "Our robotics lab in Nashik encourages students to explore coding, robotics and creative problem-solving through practical projects, maker activities and 3D printing.",
       "image_slot": "media/Collaborative Robotics Lab Workshop.png",
       "tag": "Innovation"
     },
     {
       "id": "fac-4",
-      "name": "Library & Reading Room",
-      "description": "A curated library of over 5,000 titles spanning fiction, non-fiction, and reference — a quiet haven for readers and researchers alike.",
+      "name": "Knowledge",
+      "description": "A welcoming library with a curated collection of fiction, non-fiction and reference books gives students space to read, explore ideas and develop independent learning habits.",
       "image_slot": "media/Brighter Minds in the School Library.png",
       "tag": "Knowledge"
     },
     {
       "id": "fac-5",
-      "name": "Sports Grounds",
-      "description": "Expansive outdoor grounds for cricket, football, athletics, and more — supporting physical fitness and team spirit.",
+      "name": "Sports",
+      "description": "Outdoor sports grounds provide space for activities such as cricket, football and athletics, helping students build fitness, teamwork and confidence.",
       "image_slot": "media/Sports.png",
       "tag": "Sports"
     },
     {
       "id": "fac-6",
-      "name": "Performing Arts Centre",
-      "description": "A dedicated stage and rehearsal space for drama, music, and dance — nurturing every child's creative voice.",
+      "name": "Arts",
+      "description": "A dedicated stage and rehearsal space for drama, music and dance encourages students to express themselves and develop creativity and confidence.",
       "image_slot": "media/Creative Arts Rehearsal at Trium School.png",
       "tag": "Arts"
     }
@@ -175,7 +175,7 @@
 
   "cta": {
     "heading": "See it for yourself",
-    "body": "Schedule a campus visit and experience The Trium School in person. \nWe'd love to show you around.",
+    "body": "Looking for a school near Gangapur Road? Visit The Trium School campus in Makhmalabad, Nashik, and explore the learning spaces and facilities designed for your child's growth.",
     "button": "Book a campus visit"
   }
 }

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Helmet } from "@dr.pogodin/react-helmet";
 import { motion } from "motion/react";
-import { Link, useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 import { ArrowRight, X } from "lucide-react";
 import { about, home } from "virtual:content";
 // const site = "https://triumschool.in";
@@ -77,68 +77,97 @@ export default function AboutPage() {
       window.removeEventListener("keydown", handleEscape);
     };
   }, [principalModalOpen]);
-  // const jsonLd = {
-  //   "@context": "https://schema.org",
-  //   "@type": "AboutPage",
-  //   "@id": `${url}#webpage`,
-  //   name: "About Us — The Trium School",
-  //   url,
-  //   isPartOf: {
-  //     "@id": `${site}/#website`,
-  //   },
-  //   about: {
-  //     "@id": `${site}/#organization`,
-  //   },
-  // };
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://triumschool.in/about#webpage",
+        url: "https://triumschool.in/about",
+        name: "The Trium School Makhmalabad, Nashik | About Us",
+        description:
+          "The Trium School in Makhmalabad, Nashik: founded in 2024 to nurture curiosity, character and capability through holistic, inquiry-led education.",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mentions: {
+          "@id": "https://triumschool.in/about#principal",
+        },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: "https://triumschool.in/media/Cheerful%20School%20Corridor%20Walk.png",
+        },
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "Person",
+        "@id": "https://triumschool.in/about#principal",
+        name: "Dr. Anjali Srivaastava",
+        jobTitle: "Principal",
+        image: "https://triumschool.in/media/principal.png",
+        worksFor: {
+          "@id": "https://triumschool.in/#school",
+        },
+      },
+    ],
+  };
+;
   return (
     <>
       <Helmet>
-        <title>About Us – The Trium School, Nashik</title>
+        <title>The Trium School Makhmalabad, Nashik | About Us</title>
         <meta
           name="description"
-          content="Learn about The Trium School's story, vision, mission, values, and leadership team. A K-12 school in Makhmalabad, Nashik built for the future."
+          content="The Trium School in Makhmalabad, Nashik: founded in 2024 to nurture curiosity, character and capability through holistic, inquiry-led education."
         />
-        {/* Open Graph Tags */}
+        <link rel="canonical" href="https://triumschool.in/about" />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_IN" />
         <meta property="og:site_name" content="The Trium School" />
         <meta property="og:url" content="https://triumschool.in/about" />
         <meta
           property="og:title"
-          content="About The Trium School | Our Vision, Mission & Leadership"
+          content="About The Trium School, Makhmalabad, Nashik"
         />
         <meta
           property="og:description"
-          content="Discover The Trium School in Nashik. Explore our story, educational vision, core values and leadership shaping future-ready learners."
+          content="Discover The Trium School's story, vision, mission and values. Founded in 2024 in Makhmalabad, Nashik, we nurture curiosity, character and capability through holistic, inquiry-led education."
         />
         <meta
           property="og:image"
-          content="https://triumschool.in/media/principal.png"
+          content="https://triumschool.in/media/Cheerful%20School%20Corridor%20Walk.png"
         />
         <meta
           property="og:image:alt"
-          content="Dr. Anjali Srivaastava, Principal of The Trium School"
+          content="School corridor at The Trium School, Nashik"
         />
-        <meta property="og:image:type" content="image/png" />
-
-        {/* Twitter/X Cards */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="About The Trium School | Our Vision, Mission & Leadership"
+          content="About The Trium School, Makhmalabad, Nashik"
         />
         <meta
           name="twitter:description"
-          content="Discover The Trium School in Nashik. Explore our story, educational vision, core values and leadership shaping future-ready learners."
+          content="Discover The Trium School's story, vision, mission and values through holistic, inquiry-led education."
         />
         <meta
           name="twitter:image"
-          content="https://triumschool.in/media/principal.png"
+          content="https://triumschool.in/media/Cheerful%20School%20Corridor%20Walk.png"
         />
         <meta
           name="twitter:image:alt"
-          content="Dr. Anjali Srivaastava, Principal of The Trium School"
+          content="School corridor at The Trium School, Nashik"
         />
+
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
 
       <main>

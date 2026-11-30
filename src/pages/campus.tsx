@@ -342,26 +342,130 @@ function GallerySlider({ images }: { images: GalleryImage[] }) {
 
 export default function CampusPage() {
   const navigate = useNavigate();
-  // const jsonLd = {
-  //   "@context": "https://schema.org",
-  //   "@type": "WebPage",
-  //   "@id": `${url}#webpage`,
-  //   name: "Campus & Facilities — The Trium School",
-  //   url,
-  //   isPartOf: {
-  //     "@id": `${site}/#website`,
-  //   },
-  //   about: {
-  //     "@id": `${site}/#organization`,
-  //   },
-  // };
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://triumschool.in/campus#webpage",
+        url: "https://triumschool.in/campus",
+        name: "School Campus in Makhmalabad, Nashik | The Trium School",
+        description:
+          "The Trium School campus in Makhmalabad, Nashik has science labs, robotics, sports grounds, smart classrooms and a library. Arrange a visit today.",
+        inLanguage: "en-IN",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/campus#facilities",
+        },
+      },
+      {
+        "@type": "Place",
+        "@id": "https://triumschool.in/campus#campus",
+        name: "The Trium School Campus",
+        url: "https://triumschool.in/campus",
+        description:
+          "The Trium School campus in Makhmalabad, Nashik features smart classrooms, science laboratories, a STEM and robotics studio, a library, sports grounds and a performing arts centre.",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Sulewadi Road, Makhmalabad",
+          addressLocality: "Nashik",
+          addressRegion: "Maharashtra",
+          addressCountry: "IN",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 20.050842,
+          longitude: 73.765086,
+        },
+        containedInPlace: {
+          "@id": "https://triumschool.in/#school",
+        },
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://triumschool.in/campus#facilities",
+        name: "Campus Facilities at The Trium School",
+        description:
+          "Learning, innovation, sports, reading and creative facilities available at The Trium School campus.",
+        numberOfItems: 6,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            item: {
+              "@type": "EducationalOccupationalProgram",
+              name: "Smart Classrooms",
+              description:
+                "Bright, airy classrooms equipped with interactive smart boards and flexible seating for collaborative and individual learning.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            item: {
+              "@type": "EducationalOccupationalProgram",
+              name: "Science Laboratories",
+              description:
+                "Fully equipped science laboratories where students conduct hands-on experiments and develop scientific curiosity.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            item: {
+              "@type": "EducationalOccupationalProgram",
+              name: "STEM and Robotics Studio",
+              description:
+                "A dedicated maker space with robotics kits, coding stations and 3D printing tools where students develop ideas and prototypes.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 4,
+            item: {
+              "@type": "EducationalOccupationalProgram",
+              name: "Library and Reading Room",
+              description:
+                "A curated library of over 5,000 titles spanning fiction, non-fiction and reference materials.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 5,
+            item: {
+              "@type": "EducationalOccupationalProgram",
+              name: "Sports Grounds",
+              description:
+                "Outdoor grounds for cricket, football, athletics and other sporting activities.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 6,
+            item: {
+              "@type": "EducationalOccupationalProgram",
+              name: "Performing Arts Centre",
+              description:
+                "A dedicated stage and rehearsal space for drama, music and dance.",
+            },
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
       <Helmet>
-        <title>Campus & Facilities — The Trium School, Nashik</title>
+        <title>School Campus in Makhmalabad, Nashik | The Trium School</title>
         <meta
           name="description"
-          content="Explore The Trium School campus in Makhmalabad, Nashik — smart classrooms, science labs, STEM studio, library, sports grounds, and performing arts centre."
+          content="The Trium School campus in Makhmalabad, Nashik has science labs, robotics, sports grounds, smart classrooms and a library. Arrange a visit today."
         />
         <link rel="canonical" href="https://triumschool.in/campus" />
         <meta property="og:type" content="website" />
@@ -370,7 +474,7 @@ export default function CampusPage() {
         <meta property="og:url" content="https://triumschool.in/campus" />
         <meta
           property="og:title"
-          content="Campus & Facilities | The Trium School, Nashik"
+          content="School Campus in Makhmalabad, Nashik | The Trium School"
         />
         <meta
           property="og:description"
@@ -384,11 +488,10 @@ export default function CampusPage() {
           property="og:image:alt"
           content="Architecture and campus exterior of The Trium School"
         />
-
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Campus & Facilities | The Trium School, Nashik"
+          content="School Campus in Makhmalabad, Nashik | The Trium School"
         />
         <meta
           name="twitter:description"
@@ -402,6 +505,10 @@ export default function CampusPage() {
           name="twitter:image:alt"
           content="Architecture and campus exterior of The Trium School"
         />
+
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
 
       <main>

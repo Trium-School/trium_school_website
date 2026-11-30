@@ -203,27 +203,70 @@ function LinaPortrait() {
 }
 
 export default function OurPartnersPage() {
-  // const jsonLd = {
-  //   "@context": "https://schema.org",
-  //   "@type": "WebPage",
-  //   "@id": `${PAGE_URL}#webpage`,
-  //   url: PAGE_URL,
-  //   name: "Our Partners — Dreamtime Learning | The Trium School",
-  //   description:
-  //     "Discover The Trium School's pre-primary curriculum partnership with Dreamtime Learning and its approach to early childhood education.",
-  //   isPartOf: { "@id": `${SITE}/#website` },
-  //   about: { "@id": `${SITE}/#organization` },
-  // };
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://triumschool.in/our-partners#webpage",
+        url: "https://triumschool.in/our-partners",
+        name: "Our Educational Partners in Nashik | The Trium School",
+        description:
+          "The Trium School, Nashik partners with Dreamtime Learning for pre-primary education, brain-based learning, creativity and future-ready skills.",
+        inLanguage: "en-IN",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/our-partners#partnership",
+        },
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://www.dreamtimelearning.com/#organization",
+        name: "Dreamtime Learning",
+        url: "https://www.dreamtimelearning.com/",
+        description:
+          "An education ecosystem focused on brain-based learning, creativity, independent thinking and child development.",
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://triumschool.in/our-partners#partnership",
+        name: "The Trium School and Dreamtime Learning Partnership",
+        description:
+          "Dreamtime Learning is the pre-primary curriculum partner of The Trium School. The partnership supports engaging early education through brain-based learning, creativity, independent thinking and emotional growth.",
+        member: [
+          {
+            "@id": "https://triumschool.in/#school",
+          },
+          {
+            "@id": "https://www.dreamtimelearning.com/#organization",
+          },
+        ],
+      },
+      {
+        "@type": "Person",
+        "@id": "https://triumschool.in/our-partners#lina-ashar",
+        name: "Lina Ashar",
+        jobTitle: "Founder, Dreamtime Learning",
+        image: "https://triumschool.in/media/Lina-Asher.png",
+        worksFor: {
+          "@id": "https://www.dreamtimelearning.com/#organization",
+        },
+      },
+    ],
+  };
 
   return (
     <>
       <Helmet>
-        <title>
-          Our Partners | Dreamtime Learning — The Trium School, Nashik
-        </title>
+        <title>Our Educational Partners in Nashik | The Trium School</title>
         <meta
           name="description"
-          content="Explore The Trium School's partnership with Dreamtime Learning for pre-primary education, brain-based learning, creativity and future-ready foundations in Nashik."
+          content="The Trium School, Nashik partners with Dreamtime Learning for pre-primary education, brain-based learning, creativity and future-ready skills."
         />
         <link rel="canonical" href="https://triumschool.in/our-partners" />
         <meta property="og:type" content="website" />
@@ -232,38 +275,41 @@ export default function OurPartnersPage() {
         <meta property="og:url" content="https://triumschool.in/our-partners" />
         <meta
           property="og:title"
-          content="Our Educational Partners | The Trium School"
+          content="Our Educational Partners in Nashik | The Trium School"
         />
         <meta
           property="og:description"
-          content="Discover The Trium School's partnership with Dreamtime Learning, bringing brain-based learning, creativity, confidence and future-ready skills to early education."
+          content="Discover The Trium School's partnership with Dreamtime Learning, supporting brain-based learning, creativity, confidence and future-ready skills in early education."
         />
         <meta
           property="og:image"
-          content="https://triumschool.in/media/Dreamtime-Learning-Logo.avif"
+          content="https://triumschool.in/media/Our%20Partners.png"
         />
         <meta
           property="og:image:alt"
-          content="Dreamtime Learning logo, curriculum partner of The Trium School"
+          content="Students engaged in classroom learning at The Trium School"
         />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Our Educational Partners | The Trium School"
+          content="Our Educational Partners in Nashik | The Trium School"
         />
         <meta
           name="twitter:description"
-          content="Discover The Trium School's partnership with Dreamtime Learning, bringing brain-based learning, creativity, confidence and future-ready skills to early education."
+          content="Discover The Trium School's partnership with Dreamtime Learning, supporting brain-based learning, creativity, confidence and future-ready skills in early education."
         />
         <meta
           name="twitter:image"
-          content="https://triumschool.in/media/Dreamtime-Learning-Logo.avif"
+          content="https://triumschool.in/media/Our%20Partners.png"
         />
         <meta
           name="twitter:image:alt"
-          content="Dreamtime Learning logo, curriculum partner of The Trium School"
+          content="Students engaged in classroom learning at The Trium School"
         />
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
 
       <main className="overflow-hidden bg-white text-[#17254A]">

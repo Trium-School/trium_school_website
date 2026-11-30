@@ -53,23 +53,68 @@ export default function AdmissionsPage() {
   // const description =
   //   "Apply for admissions at The Trium School, Nashik. Accepting applications for 2026–27 across Early Years (Nursery–KG) and Primary School (Grades 1–5).";
 
-  // const jsonLd = {
-  //   "@context": "https://schema.org",
-  //   "@type": "WebPage",
-  //   "@id": `${url}#webpage`,
-  //   name: title,
-  //   url,
-  //   isPartOf: { "@id": `${site}/#website` },
-  //   about: { "@id": `${site}/#organization` },
-  //   mainEntity: {
-  //     "@type": "EducationalOrganization",
-  //     "@id": `${site}/#organization`,
-  //     name: "The Trium School",
-  //     url: site,
-  //     description:
-  //       "Admissions open for 2026–27 across Early Years (Nursery–KG) and Primary School (Grades 1–5) at The Trium School, Nashik.",
-  //   },
-  // };
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://triumschool.in/admissions#webpage",
+        url: "https://triumschool.in/admissions",
+        name: "School Admission: Makhmalabad Nashik | The Trium School",
+        description:
+          "School admission for 2027–28 is open at The Trium School, Makhmalabad, Nashik. Apply for Nursery, KG or primary grades and arrange a campus visit.",
+        inLanguage: "en-IN",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/admissions#admissions",
+        },
+        hasPart: {
+          "@id": "https://triumschool.in/admissions#faq",
+        },
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://triumschool.in/admissions#admissions",
+        name: "The Trium School Admissions",
+        url: "https://triumschool.in/admissions",
+        description:
+          "Admissions for the 2027–28 academic year are open for Nursery, KG and primary grades at The Trium School in Makhmalabad, Nashik.",
+        parentOrganization: {
+          "@id": "https://triumschool.in/#school",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://triumschool.in/admissions#faq",
+        url: "https://triumschool.in/admissions",
+        name: "Frequently Asked Questions – Admissions",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What is the age criterion for Early Years?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Children aged 3 years are eligible for Nursery. The child must turn 3 by June 30th of the admission year.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What documents are required for admission?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Birth certificate, previous school report card (if applicable), passport-size photographs, and address proof. Our team will share a complete checklist after your enquiry.",
+            },
+          },
+        ],
+      },
+    ],
+  };
+
 
   const [openFaq, setOpenFaq] = useState<string | null>(null);
   const [formData, setFormData] = useState<FormData>({
@@ -86,7 +131,9 @@ export default function AdmissionsPage() {
 
   function handleChange(
     e: React.ChangeEvent<
-      HTMLInputElement | globalThis.HTMLTextAreaElement | globalThis.HTMLSelectElement
+      | HTMLInputElement
+      | globalThis.HTMLTextAreaElement
+      | globalThis.HTMLSelectElement
     >,
   ) {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -132,10 +179,10 @@ export default function AdmissionsPage() {
   return (
     <>
       <Helmet>
-        <title>Admissions 2027–28 | The Trium School, Nashik</title>
+        <title>School Admission: Makhmalabad Nashik | The Trium School</title>
         <meta
           name="description"
-          content="Begin your child's triumph story at The Trium School. Applications are now open for 2027–28. Explore the admission process and enquire today."
+          content="School admission for 2027–28 is open at The Trium School, Makhmalabad, Nashik. Apply for Nursery, KG or primary grades and arrange a campus visit."
         />
         <link rel="canonical" href="https://triumschool.in/admissions" />
         <meta property="og:type" content="website" />
@@ -144,32 +191,26 @@ export default function AdmissionsPage() {
         <meta property="og:url" content="https://triumschool.in/admissions" />
         <meta
           property="og:title"
-          content="Admissions 2027–28 | The Trium School, Nashik"
+          content="School Admission 2027–28 | The Trium School, Nashik"
         />
         <meta
           property="og:description"
-          content="Begin your child's triumph story at The Trium School. Applications are now open for 2027–28. Explore the admission process and enquire today."
+          content="Admissions for 2027–28 are open at The Trium School, Makhmalabad, Nashik. Apply for Nursery, KG or primary grades and arrange a campus visit."
         />
-        <meta
-          property="og:image"
-          content="https://triumschool.in/airo-assets/images/layouts/header/the-trium-school"
-        />
-        <meta property="og:image:alt" content="The Trium School logo" />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Admissions 2027–28 | The Trium School, Nashik"
+          content="School Admission 2027–28 | The Trium School, Nashik"
         />
         <meta
           name="twitter:description"
-          content="Begin your child's triumph story at The Trium School. Applications are now open for 2027–28. Explore the admission process and enquire today."
+          content="Admissions for 2027–28 are open at The Trium School, Makhmalabad, Nashik. Apply for Nursery, KG or primary grades and arrange a campus visit."
         />
-        <meta
-          name="twitter:image"
-          content="https://triumschool.in/airo-assets/images/layouts/header/the-trium-school"
-        />
-        <meta name="twitter:image:alt" content="The Trium School logo" />
+
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
 
       <main>

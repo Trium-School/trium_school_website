@@ -2,40 +2,40 @@
   "hero": {
     "eyebrow": "Academics",
     "title": "A curriculum designed for your child",
-    "subtitle": "From Nursery to Grade 5, our programmes blend academic rigour with creativity, critical thinking, and real-world skills — giving every student the foundation to thrive."
+    "subtitle": "At The Trium School, our Early Years and primary programmes from Nursery to Grade 5 combine academic foundations, creativity, inquiry and experiential learning to nurture confident, curious and independent learners."
   },
   "philosophy": {
     "heading": "Our teaching philosophy",
     "body": [
       {
         "id": "p1",
-        "text": "At Trium, we believe learning happens best when students are active participants — not passive recipients. Our inquiry-based approach encourages children to ask questions, make connections, and construct their own understanding of the world."
+        "text": "At The Trium School, learning happens best when students are active participants, not passive recipients. Our inquiry-based learning approach encourages children to ask questions, investigate ideas, make connections and develop their own understanding of the world."
       },
       {
         "id": "p2",
-        "text": "Every lesson is designed with purpose: to build knowledge, develop skills, and nurture the dispositions that make a lifelong learner. We balance structured academic content with open-ended exploration, ensuring students are both prepared for assessments and genuinely excited about learning."
+        "text": "Every lesson is designed to build knowledge, develop skills and nurture lifelong learning habits. We balance structured academic learning with hands-on exploration, helping students strengthen their understanding while developing curiosity, confidence and independent thinking."
       }
     ],
     "pillars": [
       {
         "id": "ph1",
         "title": "Inquiry-based learning",
-        "description": "Students explore concepts through questions, investigation, and reflection rather than rote memorisation."
+        "description": "Students explore concepts through questions, investigation and reflection, developing understanding rather than relying on rote memorisation."
       },
       {
         "id": "ph2",
         "title": "Differentiated instruction",
-        "description": "Teachers adapt their approach to meet each student where they are, ensuring no child is left behind or unchallenged."
+        "description": "Teachers adapt learning activities to individual needs, helping every student progress with appropriate guidance and support."
       },
       {
         "id": "ph3",
         "title": "Integrated curriculum",
-        "description": "Subjects are connected meaningfully — a science unit might incorporate maths, writing, and art — reflecting how the real world works."
+        "description": "Subjects connect through meaningful learning experiences, allowing students to understand how different ideas relate to the real world."
       },
       {
         "id": "ph4",
         "title": "Assessment for learning",
-        "description": "We use ongoing, formative assessment to guide teaching and give students actionable feedback, not just grades."
+        "description": "Ongoing formative assessments help teachers understand student progress and provide feedback that guides the next steps in learning."
       }
     ]
   },
@@ -55,7 +55,7 @@
       "grades": "Nursery – KG",
       "boards": "Nursery – KG",
       "age_range": "Ages 3–6",
-      "description": "A play-based, nurturing environment that builds foundational literacy, numeracy, and social skills through exploration and structured play.",
+      "description": "Our Early Years education programme in Nashik provides a nurturing, play-based environment where children build foundational literacy, numeracy and social skills through exploration and structured activities.",
       "highlights": [
         {
           "id": "pr1h1",
@@ -81,7 +81,7 @@
       "grades": "Grade 1 – Grade 5",
       "boards": "CBSE",
       "age_range": "Ages 6–11",
-      "description": "At Trium we follow a progressive CBSE curriculum aligned to NEP. A rigorous yet joyful programme that builds strong academic foundations across all subjects while developing critical thinking and collaboration skills.",
+      "description": "Our primary school programme builds strong academic foundations while encouraging critical thinking, creativity and collaboration through engaging classroom experiences and practical learning activities.",
       "highlights": [
         {
           "id": "pr2h1",
@@ -130,7 +130,7 @@
   ],
   "cocurricular": {
     "heading": "Co-curricular & beyond the classroom",
-    "subheading": "We believe education extends far beyond textbooks. Our co-curricular programme is designed to discover and develop every student's unique talents.",
+    "subheading": "Education extends beyond textbooks and classrooms. At The Trium School, experiential learning through sports, performing arts, creative activities, STEM projects and community experiences helps students develop practical skills, confidence and curiosity.",
     "areas": [
       {
         "id": "cc1",
