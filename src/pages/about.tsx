@@ -112,6 +112,7 @@ export default function AboutPage() {
         jobTitle: "Principal",
         image: "https://triumschool.in/media/principal.png",
         worksFor: {
+          "@type": "School",
           "@id": "https://triumschool.in/#school",
         },
       },
