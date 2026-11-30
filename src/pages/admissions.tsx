@@ -85,6 +85,7 @@ export default function AdmissionsPage() {
         description:
           "Admissions for the 2027–28 academic year are open for Nursery, KG and primary grades at The Trium School in Makhmalabad, Nashik.",
         parentOrganization: {
+          "@type": "Organization",
           "@id": "https://triumschool.in/#school",
         },
       },

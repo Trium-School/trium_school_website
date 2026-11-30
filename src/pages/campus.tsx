@@ -383,6 +383,7 @@ export default function CampusPage() {
           longitude: 73.765086,
         },
         containedInPlace: {
+          "@type": "School",
           "@id": "https://triumschool.in/#school",
         },
       },
