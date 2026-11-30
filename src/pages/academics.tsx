@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { useLocation } from "react-router";
 import { Helmet } from "@dr.pogodin/react-helmet";
 import { motion } from "motion/react";
@@ -19,7 +19,7 @@ function FadeUp({
   delay = 0,
   className = "",
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   delay?: number;
   className?: string;
 }) {
@@ -103,66 +103,114 @@ export default function AcademicsPage() {
 
   //   return () => cancelAnimationFrame(frame);
   // }, [location.pathname, location.hash, location.search]);
-  //   const jsonLd = {
-  //     '@context': 'https://schema.org',
-  //     '@type': 'WebPage',
-  //     '@id': `${url}#webpage`,
-  //     name: 'Academics — The Trium School',
-  //     url,
-  //     isPartOf: {
-  //       '@id': `${site}/#website`
-  //     },
-  //     about: {
-  //       '@id': `${site}/#organization`
-  //     }
-  //   };
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://triumschool.in/academics#webpage",
+        url: "https://triumschool.in/academics",
+        name: "Primary School in Makhmalabad, Nashik | The Trium School",
+        description:
+          "The Trium School offers Nursery to Grade 5 in Makhmalabad Nashik, with inquiry-based teaching, hands-on projects, STEM, sports and creative arts.",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/academics#programmes",
+        },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: "https://triumschool.in/media/Students%20Walking%20Through%20Modern%20Campus.png",
+        },
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://triumschool.in/academics#programmes",
+        name: "Academic Programmes at The Trium School",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Early Years",
+            description:
+              "Nursery to KG, ages 3–6. A play-based programme developing foundational literacy, numeracy and social skills.",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Primary School",
+            description:
+              "Grades 1–5, ages 6–11. A progressive CBSE curriculum aligned with NEP, developing academic foundations, critical thinking and collaboration.",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Secondary School",
+            description:
+              "Grades 6–10, ages 11–16. A progressive CBSE curriculum connecting disciplines and developing critical thinking and problem-solving.",
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
       <Helmet>
-        <title>Academics — The Trium School, Nashik</title>
+        <title>Primary School in Makhmalabad, Nashik | The Trium School</title>
         <meta
           name="description"
-          content="Explore The Trium School's K-12 curriculum, teaching philosophy, co-curricular activities, and faculty. Inquiry-based learning for Early Years through Primary School."
+          content="The Trium School offers Nursery to Grade 5 in Makhmalabad Nashik, with inquiry-based teaching, hands-on projects, STEM, sports and creative arts."
         />
         <link rel="canonical" href="https://triumschool.in/academics" />
+
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_IN" />
         <meta property="og:site_name" content="The Trium School" />
         <meta property="og:url" content="https://triumschool.in/academics" />
         <meta
           property="og:title"
-          content="Academics | Curriculum at The Trium School"
+          content="Primary School in Makhmalabad, Nashik | The Trium School"
         />
         <meta
           property="og:description"
-          content="Explore the academic programmes at The Trium School, where inquiry-based learning, creativity, critical thinking and real-world experiences help every child thrive."
+          content="The Trium School offers Nursery to Grade 5 in Makhmalabad Nashik, with inquiry-based teaching, hands-on projects, STEM, sports and creative arts."
         />
         <meta
           property="og:image"
-          content="https://triumschool.in/media/Sports.png"
+          content="https://triumschool.in/media/Students%20Walking%20Through%20Modern%20Campus.png"
         />
         <meta
           property="og:image:alt"
-          content="Students playing sports at The Trium School"
+          content="Students walking through the modern campus at The Trium School"
         />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Academics | Curriculum at The Trium School"
+          content="Primary School in Makhmalabad, Nashik | The Trium School"
         />
         <meta
           name="twitter:description"
-          content="Explore the academic programmes at The Trium School, where inquiry-based learning, creativity, critical thinking and real-world experiences help every child thrive."
+          content="The Trium School offers Nursery to Grade 5 in Makhmalabad Nashik, with inquiry-based teaching, hands-on projects, STEM, sports and creative arts."
         />
         <meta
           name="twitter:image"
-          content="https://triumschool.in/media/Sports.png"
+          content="https://triumschool.in/media/Students%20Walking%20Through%20Modern%20Campus.png"
         />
         <meta
           name="twitter:image:alt"
-          content="Students playing sports at The Trium School"
+          content="Students walking through the modern campus at The Trium School"
         />
+
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
 
       <main>

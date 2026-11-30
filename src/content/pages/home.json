@@ -1,27 +1,27 @@
 {
-"hero": [
-  {
-    "trust_badge": "Admissions Open 2027–28",
-    "tagline": "Where Every Child Triumphs",
-    "subtitle": "We nurture every child through three forces held in balance: a curious Mind, a strong Body, and an expressive Soul.",
-    "cta_primary": "Apply Now",
-    "cta_secondary": "Explore Campus"
-  },
-  {
-    "trust_badge": "Learning Beyond Textbooks",
-    "tagline": "A School Built by IIT, ISB, BITS minds Designed for Your Child",
-    "subtitle": "The Trium School Campus, Sulewadi Road, Makhmalabad, Nashik",
-    "cta_primary": "Explore Academics",
-    "cta_secondary": "Discover Our Approach"
-  },
-  {
-    "trust_badge": "A Campus Built for Discovery",
-    "tagline": "ONE CHILD, INFINITE POSSIBILITIES",
-    "subtitle": "The right school can turn possibilities to reality.",
-    "cta_primary": "Explore Campus",
-    "cta_secondary": "Start Your Journey"
-  }
-],
+  "hero": [
+    {
+      "trust_badge": "Admissions Open 2027–28",
+      "tagline": "Where Every Child Triumphs",
+      "subtitle": "Nurturing curious minds, confident learners and balanced individuals through academics, creativity and real-world learning.",
+      "cta_primary": "Apply Now",
+      "cta_secondary": "Explore Campus"
+    },
+    {
+      "trust_badge": "Learning Beyond Textbooks",
+      "tagline": "A School Built by IIT, ISB, BITS minds Designed for Your Child",
+      "subtitle": "The Trium School Campus, Sulewadi Road, Makhmalabad, Nashik",
+      "cta_primary": "Explore Academics",
+      "cta_secondary": "Discover Our Approach"
+    },
+    {
+      "trust_badge": "A Campus Built for Discovery",
+      "tagline": "ONE CHILD, INFINITE POSSIBILITIES",
+      "subtitle": "The right school can turn possibilities to reality.",
+      "cta_primary": "Explore Campus",
+      "cta_secondary": "Start Your Journey"
+    }
+  ],
   "differentiators": {
     "eyebrow": "The Trium Difference",
     "heading": "What Makes Trium Truly Unique",
@@ -32,7 +32,7 @@
         "number": "01",
         "title": "Academic Excellence And Beyond",
         "subtitle": "Mind, Body and Soul",
-        "description": "Strong academics enriched by sports, arts and hands-on experiences that develop Mind, Body and Soul, our curriculum goes far beyond textbooks",
+        "description": "At The Trium School, academic learning goes beyond textbooks. Our holistic, CBSE-aligned approach brings together strong academics, sports, arts and hands-on experiences to nurture the mind, strengthen the body and encourage the development of character.",
         "highlights": [
           "Holistic curriculum",
           "Physical & mental wellness",
@@ -44,7 +44,7 @@
         "number": "02",
         "title": "AI Powered Teachers",
         "subtitle": "Mentors Who Inspire",
-        "description": "Exceptional educators, continuous training and personal attention to help every child learn with confidence. They bring global perspectives into every classroom, building deep, trust-based relationships with students. Our teachers are supported by our AI backbone to help give personal attention to every child.",
+        "description": "At The Trium School, dedicated educators create a supportive learning environment where every child receives guidance and encouragement. Through continuous professional development and thoughtful teaching practices, our teachers make learning more engaging and responsive to individual needs. Our excellent teachers are supported by our proprietary artificial intelligence backbone which allows them to provide individualised attention to every child building a deep trust-based relationship.",
         "highlights": [
           "Globally trained educators",
           "Low student-teacher ratio",
@@ -56,7 +56,7 @@
         "number": "03",
         "title": "Trium Orator",
         "subtitle": "The Art of Confident Communication",
-        "description": "Trium Orator is our signature communication and public speaking programme — unique to our school. From structured debates and Model UN to storytelling workshops and presentation masterclasses, every Trium student graduates as a confident, articulate communicator. Because in today's world, how you speak matters as much as what you know.",
+        "description": "Trium Orator is signature communication and public speaking programme, designed to help students express their ideas with confidence and clarity. Through structured debates, Model United Nations (MUN), storytelling workshops and presentation masterclasses, students develop communication skills, critical thinking and the confidence to express themselves articulately. Because in today's world, how you communicate matters as much as what you know.",
         "highlights": [
           "Signature speaking programme",
           "Debates & Model UN",
@@ -68,7 +68,7 @@
         "number": "04",
         "title": "Trium Innovator",
         "subtitle": "Building Tomorrow's Problem-Solvers",
-        "description": "Trium Innovator is our dedicated STEM and entrepreneurship programme that puts students in the driver's seat of creation. From robotics and coding to design thinking and startup pitches, students learn to identify real problems and build real solutions — developing the mindset of an innovator from an early age.",
+        "description": "Trium Innovator is The Trium School's dedicated STEM and entrepreneurship programme, encouraging students to become curious thinkers, creative problem-solvers and confident innovators. Through robotics, coding, design thinking and startup pitches, students learn to explore ideas, identify real-world problems and develop practical solutions from an early age.",
         "highlights": [
           "Robotics & coding labs",
           "Design thinking workshops",
@@ -80,7 +80,7 @@
         "number": "05",
         "title": "Real-World Education Model",
         "subtitle": "Learning That Goes Beyond the Classroom",
-        "description": "At Trium, education doesn't stop at the school gate. Our Real-World Education model integrates industry visits, community projects, live case studies, and expert-in-residence sessions into the curriculum. Students don't just learn about the world — they engage with it, building practical skills, empathy, and a sense of purpose that no textbook can teach.",
+        "description": "At The Trium School, learning extends beyond the classroom. Our Real-World Education Model connects classroom learning with industry visits, community projects, real-life case studies and expert-led sessions. These experiences help students understand how the world works while developing practical skills, empathy, critical thinking and a sense of purpose.",
         "highlights": [
           "Industry visits & internships",
           "Community impact projects",
@@ -115,7 +115,7 @@
   },
   "programs": {
     "heading": "Academic Programmes",
-    "subheading": "A learning journey designed for every stage of growth",
+    "subheading": "A Learning Journey from Nursery to Grade 12",
     "items": [
       {
         "id": "prog-1",
@@ -241,7 +241,7 @@
   },
   "admissions": {
     "heading": "Begin your child’s academic journey",
-    "subheading": "Take the first step towards a transformative education — applications are open now.",
+    "subheading": "Give your child the right start at The Trium School, Makhmalabad, Nashik. Admissions Open for 2027–28. Enquire Today and Plan a Campus Visit!",
     "cta": "Start Your Application",
     "steps": [
       {

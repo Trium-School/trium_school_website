@@ -155,16 +155,87 @@ function WeeklySchedule() {
   const isSharedRow = (row: string[]) =>
     row.slice(1).every((cell) => cell === row[1]);
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://triumschool.in/our-differentiators#webpage",
+        url: "https://triumschool.in/our-differentiators",
+        name: "Holistic School in Nashik | The Trium School",
+        description:
+          "The Trium School, Makhmalabad, Nashik offers holistic education through experiential learning, STEM innovation, communication skills and real-world projects.",
+        inLanguage: "en-IN",
+        isPartOf: {
+          "@id": "https://triumschool.in/#website",
+        },
+        about: {
+          "@id": "https://triumschool.in/#school",
+        },
+        mainEntity: {
+          "@id": "https://triumschool.in/our-differentiators#differentiators",
+        },
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://triumschool.in/our-differentiators#differentiators",
+        name: "What Makes The Trium School Different",
+        description:
+          "The key educational differentiators at The Trium School, including academic excellence, teacher development, communication skills, STEM innovation and real-world education.",
+        numberOfItems: 5,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Academic Excellence and Beyond – Mind, Body and Soul",
+            description:
+              "A progressive CBSE school approach aligned with NEP, combining academic learning, laboratory work, field trips, projects, sports and extracurricular activities.",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "World Class Teachers",
+            description:
+              "Qualified and trained teachers supported by continuous professional development and teaching resources.",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Trium Orator",
+            description:
+              "A specially developed programme led by experts to help students develop confident speaking and communication skills through curated opportunities and stage experiences.",
+          },
+          {
+            "@type": "ListItem",
+            position: 4,
+            name: "Trium Innovator",
+            description:
+              "A design programme focused on Science, Technology, Engineering, Mathematics and AI to develop innovative thinking.",
+          },
+          {
+            "@type": "ListItem",
+            position: 5,
+            name: "Trium Real-World Education Model",
+            description:
+              "Students spend five days a month working on real-life projects connected to their coursework, guided by project leads and sometimes external mentors.",
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
       <Helmet>
-        <title>Our Differentiators – The Trium School, Nashik</title>
+        <title>Holistic School in Nashik | The Trium School</title>
         <meta
           name="description"
-          content="Explore The Trium School's unique approach to education through academic excellence, expert teachers, AI innovation and real-world learning."
+          content="The Trium School, Makhmalabad, Nashik offers holistic education through experiential learning, STEM innovation, communication skills and real-world projects."
         />
-
-        {/* Open Graph Tags */}
+        <link
+          rel="canonical"
+          href="https://triumschool.in/our-differentiators"
+        />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_IN" />
         <meta property="og:site_name" content="The Trium School" />
@@ -174,32 +245,34 @@ function WeeklySchedule() {
         />
         <meta
           property="og:title"
-          content="What Makes Trium Different | The Trium School"
+          content="Holistic School in Nashik | The Trium School"
         />
         <meta
           property="og:description"
-          content="Explore The Trium School's unique approach to education through academic excellence, expert teachers, AI innovation and real-world learning."
+          content="The Trium School, Makhmalabad, Nashik offers holistic education through experiential learning, STEM innovation, communication skills and real-world projects."
         />
         <meta
           property="og:image"
           content="https://triumschool.in/airo-assets/images/layouts/header/the-trium-school"
         />
         <meta property="og:image:alt" content="The Trium School logo" />
-
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="What Makes Trium Different | The Trium School"
+          content="Holistic School in Nashik | The Trium School"
         />
         <meta
           name="twitter:description"
-          content="Explore The Trium School's unique approach to education through academic excellence, expert teachers, AI innovation and real-world learning."
+          content="The Trium School, Makhmalabad, Nashik offers holistic education through experiential learning, STEM innovation, communication skills and real-world projects."
         />
         <meta
           name="twitter:image"
           content="https://triumschool.in/airo-assets/images/layouts/header/the-trium-school"
         />
         <meta name="twitter:image:alt" content="The Trium School logo" />
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd).replace(/</g, "\\u003c")}
+        </script>
       </Helmet>
       <main>
         {/* Desktop table */}
