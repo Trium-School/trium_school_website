@@ -12,6 +12,7 @@ import AdminLoginPage from "./pages/admin/login";
 import AdminEnquiriesPage from "./pages/admin/enquiries";
 import OurPartnersPage from "./pages/our-partners";
 import BlogsPage from "./pages/blogs";
+import PrivacyPolicyPage from "./pages/privacy";
 // Eager import so renderToString doesn't hit a Suspense boundary on 404 routes
 // and abort to client rendering. The prod 404 page is tiny; the dev-tools
 // variant stays lazy because it pulls in dev-only code we don't want in
@@ -65,6 +66,10 @@ export const routes: RouteObject[] = [
     element: <BlogsPage />,
   },
   {
+    path: "/privacy",
+    element: <PrivacyPolicyPage />,
+  },
+  {
     path: "/admin/login",
     element: <AdminLoginPage />,
   },
@@ -91,5 +96,6 @@ export type Path =
   | "/careers"
   | "/admin/login"
   | "/admin/enquiries"
-  | "/blogs";
+  | "/blogs"
+  | "/privacy";
 export type Params = Record<string, string | undefined>;
